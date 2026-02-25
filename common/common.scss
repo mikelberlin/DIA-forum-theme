@@ -2,6 +2,74 @@
 @import "sidebar";
 @import "chat";
 
+// Matter font family
+@font-face {
+  font-family: "Matter";
+  src: url($matter-regular) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Matter";
+  src: url($matter-medium) format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Matter";
+  src: url($matter-semibold) format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+// Matter Mono font family
+@font-face {
+  font-family: "Matter Mono";
+  src: url($matter-mono-regular) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Matter Mono";
+  src: url($matter-mono-medium) format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Matter Mono";
+  src: url($matter-mono-semibold) format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-matter: "Matter", system-ui, -apple-system, sans-serif;
+  --font-matter-mono: "Matter Mono", ui-monospace, monospace;
+}
+
+html {
+  font-family: var(--font-matter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+code,
+pre,
+.d-editor-preview code {
+  font-family: var(--font-matter-mono);
+}
+
 .d-editor-textarea-wrapper,
 .select-kit-header {
   border-radius: var(--mint-border-radius);

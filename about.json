@@ -24,6 +24,14 @@
       "hover": "e0f2e0"
     }
   },
+  "assets": {
+    "matter-regular": "assets/Matter-Regular.woff2",
+    "matter-medium": "assets/Matter-Medium.woff2",
+    "matter-semibold": "assets/Matter-SemiBold.woff2",
+    "matter-mono-regular": "assets/MatterMono-Regular.woff2",
+    "matter-mono-medium": "assets/MatterMono-Medium.woff2",
+    "matter-mono-semibold": "assets/MatterMono-SemiBold.woff2"
+  },
   "components": [
     "https://github.com/discourse/discourse-showcased-categories.git"
   ],
