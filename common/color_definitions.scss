@@ -1,0 +1,5 @@
+$color-circle-gradient: dark-light-choose(#f1f1f1, #1b1b1b);
+
+:root {
+  --color-circle-gradient: #{$color-circle-gradient};
+}

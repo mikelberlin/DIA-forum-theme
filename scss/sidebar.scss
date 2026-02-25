@@ -1,8 +1,27 @@
+:root {
+  --d-sidebar-highlight-background: var(--tertiary-low);
+  --d-sidebar-highlight-hover-background: var(--tertiary);
+  --d-sidebar-header-icon-color: var(--tertiary);
+}
+
 #main-outlet-wrapper {
   .sidebar-wrapper {
-    --d-sidebar-highlight-color: var(--tertiary-low);
-
-    background-color: var(--secondary);
+    background-color: var(--primary-very-low);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    margin-top: 1em;
+    border-top: 2px solid var(--tertiary);
+    border-radius: var(--mint-border-radius);
+    height: calc(
+      var(--composer-vh, var(--1dvh)) * 100 - var(--header-offset, 0px) - 3em
+    );
+    top: calc(var(--header-offset) + 1em);
+
+    .sidebar-container {
+      border: none;
+    }
   }
+}
+
+.sidebar-footer-wrapper {
+  background: var(--primary-very-low);
 }
